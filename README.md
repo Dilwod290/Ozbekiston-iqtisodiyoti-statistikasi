@@ -1,0 +1,1 @@
+# Ozbekiston-iqtisodiyoti-statistikasi
